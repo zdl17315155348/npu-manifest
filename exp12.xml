@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="origin"
+            fetch="https://github.com/zdl17315155348/" />
+
+    <default remote="origin"
+             sync-j="2"
+             sync-s="false" />
+
+    <!-- LLM inference framework -->
+    <project name="open_rknpu2_lm_infer"
+             path="framework"
+             revision="8cafced157dadcb85923930569d334aba6a6384e"
+             upstream="refs/heads/feature/packed-weight-cache" />
+
+    <!-- NPU native runtime -->
+    <project name="rknpu2_matmul_open"
+             path="runtime"
+             revision="63704490077cfdb1c8209899618f832f3e6613b0"
+             upstream="refs/heads/feature/packed-weight-cache" />
+
+</manifest>
