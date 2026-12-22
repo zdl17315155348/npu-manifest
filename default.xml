@@ -17,7 +17,7 @@
     <!-- NPU native runtime -->
     <project name="rknpu2_matmul_open"
              path="runtime"
-             revision="9535ae0c738b8629d76590eb9bc8d0ee27436513"
-             upstream="refs/heads/main" />
+             revision="c307763eea96f6bceae7f0b7b709a5f712582921"
+             upstream="refs/heads/feature/reuse-weight-bounds" />
 
 </manifest>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="origin"
+            fetch="https://github.com/zdl17315155348/" />
+
+    <default remote="origin"
+             sync-j="2"
+             sync-s="false" />
+
+    <!-- LLM inference framework -->
+    <project name="open_rknpu2_lm_infer"
+             path="framework"
+             revision="ddcf3b3978f58a0a8a2391f6e31e4fb5b736e35d"
+             upstream="refs/heads/feature/weight-reclaim" />
+
+    <!-- NPU native runtime -->
+    <project name="rknpu2_matmul_open"
+             path="runtime"
+             revision="c307763eea96f6bceae7f0b7b709a5f712582921"
+             upstream="refs/heads/feature/reuse-weight-bounds" />
+
+</manifest>
