@@ -11,13 +11,13 @@
     <!-- LLM inference framework -->
     <project name="open_rknpu2_lm_infer"
              path="framework"
-             revision="8cafced157dadcb85923930569d334aba6a6384e"
-             upstream="refs/heads/feature/packed-weight-cache" />
+             revision="2531edd149e92f368a8782826833f7b8b8ed377b"
+             upstream="refs/heads/feature/adaptive-weight-reclaim" />
 
     <!-- NPU native runtime -->
     <project name="rknpu2_matmul_open"
              path="runtime"
-             revision="63704490077cfdb1c8209899618f832f3e6613b0"
-             upstream="refs/heads/feature/packed-weight-cache" />
+             revision="6997eba2226a71effb0b19c09be90eada01d2eb3"
+             upstream="refs/heads/feature/adaptive-weight-reclaim" />
 
 </manifest>
