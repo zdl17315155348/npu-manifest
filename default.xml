@@ -1,23 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <manifest>
-
-    <remote name="origin"
-            fetch="https://github.com/zdl17315155348/" />
-
-    <default remote="origin"
-             sync-j="2"
-             sync-s="false" />
-
+    <remote name="origin" fetch="https://github.com/zdl17315155348/" />
+    <default remote="origin" sync-j="2" sync-s="false" />
     <!-- LLM inference framework -->
-    <project name="open_rknpu2_lm_infer"
-             path="framework"
-             revision="2531edd149e92f368a8782826833f7b8b8ed377b"
-             upstream="refs/heads/feature/adaptive-weight-reclaim" />
-
+    <project name="open_rknpu2_lm_infer" path="framework" revision="59f9479688518e4652a8c7959e0efca0d7301ab2" upstream="refs/heads/feature/system-memory-reclaim" />
     <!-- NPU native runtime -->
-    <project name="rknpu2_matmul_open"
-             path="runtime"
-             revision="6997eba2226a71effb0b19c09be90eada01d2eb3"
-             upstream="refs/heads/feature/adaptive-weight-reclaim" />
-
+    <project name="rknpu2_matmul_open" path="runtime" revision="8203b918d938e66d9143ac46f9d8db2f8075b046" upstream="refs/heads/feature/weight-memory-management" />
 </manifest>
